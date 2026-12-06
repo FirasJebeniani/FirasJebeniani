@@ -22,10 +22,10 @@ I work where AI meets security: making machine learning systems and AI agents ha
 
 ### Tech
 
-**AI/ML:** Python · PyTorch · Hugging Face Transformers · scikit-learn · NLP · anomaly detection
-**Security:** AI agent security · adversarial ML · prompt injection defense
-**Web:** JavaScript · TypeScript · React · Node.js · Express · MongoDB · Angular
-**Other:** C/C++ · Git · Linux · GIS / geospatial APIs
+- **AI/ML:** Python · PyTorch · Hugging Face Transformers · scikit-learn · NLP · anomaly detection
+- **Security:** AI agent security · adversarial ML · prompt injection defense
+- **Web:** JavaScript · TypeScript · React · Node.js · Express · MongoDB · Angular
+- **Other:** C/C++ · Git · Linux · GIS / geospatial APIs
 
 ### Contact
 
