@@ -1,35 +1,42 @@
-## Hi, I'm Firas 👋
+<p align="center">
+  <img src="assets/header.svg" alt="Firas Jebeniani: CS Engineering student at ENSI, co-founder and CTO of T-Universe, full-stack developer, AI security and machine learning" width="100%">
+</p>
 
-Computer Science Engineering student at **ENSI** and co-founder & CTO of **T-Universe**.
-I work on two fronts:
+<p align="center">
+  <a href="https://www.linkedin.com/in/firas-jebeniani-93154a396/"><img src="https://img.shields.io/badge/LinkedIn-Firas_Jebeniani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://market-place-sooty-six.vercel.app"><img src="https://img.shields.io/badge/T--Universe-Live-22d3ee?style=for-the-badge&logo=vercel&logoColor=white" alt="T-Universe live site"></a>
+  <img src="https://img.shields.io/badge/Open_to-Internships_%26_Part--time-3fb950?style=for-the-badge" alt="Open to internships and part-time roles">
+</p>
 
-- **Full-stack development:** building T-Universe end to end with React, Node.js and MongoDB.
-- **AI security & ML:** making machine learning systems and AI agents hard to fool.
+<p align="center">
+  <img src="assets/achievements.svg" alt="2nd place Go Data Science 5.0 · Finalist TSYP CIS Challenge · Top 5 finalist TuniHack 12.0" width="100%">
+</p>
 
-🏆 2nd place, Go Data Science 5.0 · Finalist, TSYP CIS Challenge · Finalist (top 5), TuniHack 12.0
+## 🚀 Featured work
 
-### Featured work
+<p align="center">
+  <a href="https://market-place-sooty-six.vercel.app"><img src="assets/card-tuniverse.svg" alt="T-Universe" width="49%"></a>
+  <a href="https://github.com/housseinelyatim-exe/TuniHack-12.0-AgentHalo"><img src="assets/card-agenthalo.svg" alt="AgentHalo" width="49%"></a>
+  <a href="https://github.com/FirasJebeniani/CIS-challenge"><img src="assets/card-groundtruth.svg" alt="Ground Truth Under Attack" width="49%"></a>
+  <a href="https://github.com/Asser-Saadaoui/Go-Data-Science-2nd-Place-Solution"><img src="assets/card-esg.svg" alt="ESG Classification" width="49%"></a>
+</p>
 
-| Project | What it is | Stack |
+## 🧰 Tech
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,js,ts,angular,vite&theme=dark" alt="React, Node.js, Express, MongoDB, JavaScript, TypeScript, Angular, Vite"><br>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,fastapi,cpp,git,linux,vercel&theme=dark" alt="Python, PyTorch, scikit-learn, FastAPI, C++, Git, Linux, Vercel">
+</p>
+
+## 💼 Experience
+
+| | Role | |
 |---|---|---|
-| [**T-Universe**](https://market-place-sooty-six.vercel.app) · my startup | Digital-goods marketplace I'm building as CTO. Sellers open shops and sell files, which buyers download through signed, expiring links; with JWT auth, a wallet ledger, an admin panel and integration tests. | React, Node.js, Express, MongoDB |
-| [**AgentHalo**](https://github.com/housseinelyatim-exe/TuniHack-12.0-AgentHalo) · TuniHack 12.0 finalist | Browser guardian for AI agents. It tracks where every instruction and value came from and blocks prompt-injection attacks before an agent leaks a code or pays the wrong IBAN. | TypeScript, Python, DeBERTa-v3, MCP |
-| [**Ground Truth Under Attack**](https://github.com/FirasJebeniani/CIS-challenge) · TSYP CIS finalist | Four-layer defense against false-data injection in weather sensor networks: signed provenance, signal processing, ML detection, and trust & response. Catches ~80% of attacks, including attack families never seen in training. | Python, scikit-learn, Ed25519, FastAPI |
-| [**ESG Classification**](https://github.com/Asser-Saadaoui/Go-Data-Science-2nd-Place-Solution) · GODS 5.0, 2nd place | Multi-label NLP pipeline that classifies corporate text into ESG categories: a 5-fold DistilBERT ensemble with a stacking meta-learner. | PyTorch, Hugging Face |
+| 🚀 | **Co-founder & CTO**, T-Universe | 2026 – now |
+| 🤝 | **Vice Chair**, Club Citoyen Positif et Sociable (CPS ENSI) | now |
+| 🧠 | **Project Manager**, IEEE CIS Chapter, IEEE ENSI Student Branch | now |
+| ☀️ | **Software Engineering Intern**, OnRTech: rooftop solar prospecting engine on French open geodata | Jun – Aug 2026 |
 
-### Experience
-
-- **Co-founder & CTO**, T-Universe (2026–present)
-- **Software Engineering Intern**, OnRTech (Jun–Aug 2026): built a rooftop solar prospecting engine on French open geodata.
-- **Problem Setter**, DataLeaders 3.0: F1 podium prediction competition
-
-### Tech
-
-- **Full-stack:** JavaScript · TypeScript · React · Node.js · Express · MongoDB · Angular · REST APIs
-- **AI/ML:** Python · PyTorch · Hugging Face Transformers · scikit-learn · NLP · anomaly detection
-- **Security:** AI agent security · adversarial ML · prompt injection defense
-- **Other:** C/C++ · Git · Linux · GIS / geospatial APIs
-
-### Contact
-
-[LinkedIn](https://www.linkedin.com/in/firas-jebeniani-93154a396/) · open to **summer 2027 internships and part-time roles** in full-stack development, AI/ML engineering and security
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,100:a78bfa&height=110&section=footer" alt="" width="100%">
+</p>

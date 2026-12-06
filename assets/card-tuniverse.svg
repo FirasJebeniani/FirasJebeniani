@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="230" viewBox="0 0 440 230" role="img" aria-label="T-Universe: Digital-goods marketplace I'm building end to end. Sellers open shops and sell files; buyers get them through signed, expiring links. JWT auth, wallet ledger, admin panel.">
+<defs>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/>
+<animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="6s" repeatCount="indefinite"/>
+</linearGradient>
+<linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/>
+</linearGradient>
+</defs>
+<rect x="1.5" y="1.5" width="437" height="227" rx="14" fill="#161b22" stroke="url(#edge)" stroke-width="2"/>
+<rect x="24" y="20" width="140" height="24" rx="12" fill="#0d1117" stroke="#3fb950"/>
+<circle cx="38" cy="32" r="4" fill="#3fb950"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="48" y="36.5" font-family="-apple-system, 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#3fb950">My startup · CTO</text>
+<text x="24" y="76" font-family="-apple-system, 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="url(#title)">T-Universe</text>
+<text x="24" y="104" font-family="-apple-system, 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">Digital-goods marketplace I'm building end to end. Sellers</text><text x="24" y="125" font-family="-apple-system, 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">open shops and sell files; buyers get them through signed,</text><text x="24" y="146" font-family="-apple-system, 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">expiring links. JWT auth, wallet ledger, admin panel.</text>
+<rect x="24" y="186" width="56" height="24" rx="12" fill="#0d1117" stroke="#30363d"/><text x="52" y="202.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e6edf3">React</text><rect x="88" y="186" width="70" height="24" rx="12" fill="#0d1117" stroke="#30363d"/><text x="123" y="202.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e6edf3">Node.js</text><rect x="166" y="186" width="70" height="24" rx="12" fill="#0d1117" stroke="#30363d"/><text x="202" y="202.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e6edf3">Express</text><rect x="245" y="186" width="70" height="24" rx="12" fill="#0d1117" stroke="#30363d"/><text x="280" y="202.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e6edf3">MongoDB</text>
+</svg>
